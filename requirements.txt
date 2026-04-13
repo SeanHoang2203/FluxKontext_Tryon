@@ -1,0 +1,23 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch
+torchvision
+torchaudio
+torchao
+diffusers
+transformers
+peft
+bitsandbytes
+optimum-quanto
+sentencepiece
+matplotlib
+accelerate
+pillow
+opencv-python
+matplotlib
+kornia
+timm
+av
+scipy
+build
+para-attn
+gradio
