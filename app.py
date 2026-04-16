@@ -48,7 +48,7 @@ transformer_8bit = FluxTransformer2DModel.from_pretrained(
     quantization_config=quant_config,
     torch_dtype=torch.bfloat16,
 )
-transformer_8bit.load_lora_adapter("./weights",
+transformer_8bit.load_lora_adapter("sean96t/Flux-Kontext-TryOn",
                                    weight_name="tryon_lora_85k.safetensors", 
                                    adapter_name="tryon",
                                    prefix=None)

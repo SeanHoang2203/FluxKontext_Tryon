@@ -2,7 +2,10 @@
 
 A simple and efficient virtual try-on model that can ***run on a single RTX 4090*** with **1184x864 resolution**.
 
-**Online Demo**: ().
+**Online Demo**:
+<a href="https://huggingface.co/spaces/sean96t/Flux-Kontext-TryOn" style="margin: 0 2px;">
+    <img src='https://img.shields.io/badge/Space-ZeroGPU-orange?style=flat&logo=Gradio&logoColor=red' alt='Demo'>
+  </a>
 
 ## Installation
 Recommend creating a virtual env with python 3.11, e.g. with conda.
